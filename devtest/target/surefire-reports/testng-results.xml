@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="8" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-20T16:33:53 IST" name="AlertConfirmPromptSuite" finished-at="2025-07-20T16:34:15 IST" duration-ms="22074">
+    <groups>
+      <group name="negative">
+        <method signature="LoginTest.testMandatoryFieldsEmpty()[pri:1, instance:LoginTest@5f16132a]" name="testMandatoryFieldsEmpty" class="LoginTest"/>
+        <method signature="LoginTest.testInvalidCredentials()[pri:2, instance:LoginTest@5f16132a]" name="testInvalidCredentials" class="LoginTest"/>
+        <method signature="PasswordResetTest.invalidEmailTest()[pri:2, instance:PasswordResetTest@3c947bc5]" name="invalidEmailTest" class="PasswordResetTest"/>
+        <method signature="PasswordResetTest.emptyEmailTest()[pri:3, instance:PasswordResetTest@3c947bc5]" name="emptyEmailTest" class="PasswordResetTest"/>
+      </group> <!-- negative -->
+      <group name="positive">
+        <method signature="ProjectsPageTest.fetchFirstThreeProjectNames()[pri:0, instance:ProjectsPageTest@5fbdfdcf]" name="fetchFirstThreeProjectNames" class="ProjectsPageTest"/>
+        <method signature="PasswordResetTest.validEmailTest()[pri:1, instance:PasswordResetTest@3c947bc5]" name="validEmailTest" class="PasswordResetTest"/>
+        <method signature="LoginTest.testValidCredentials()[pri:3, instance:LoginTest@5f16132a]" name="testValidCredentials" class="LoginTest"/>
+      </group> <!-- positive -->
+    </groups>
+    <test started-at="2025-07-20T16:33:53 IST" name="AlertConfirmPromptSuiteTests" finished-at="2025-07-20T16:34:15 IST" duration-ms="22074">
+      <class name="PasswordResetTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:PasswordResetTest@3c947bc5]" started-at="2025-07-20T16:33:59 IST" name="setUp" finished-at="2025-07-20T16:34:00 IST" duration-ms="753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validEmailTest()[pri:1, instance:PasswordResetTest@3c947bc5]" started-at="2025-07-20T16:34:00 IST" name="validEmailTest" finished-at="2025-07-20T16:34:01 IST" duration-ms="1021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validEmailTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:PasswordResetTest@3c947bc5]" started-at="2025-07-20T16:34:01 IST" name="afterMethod" finished-at="2025-07-20T16:34:01 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validEmailTest status=SUCCESS method=PasswordResetTest.validEmailTest()[pri:1, instance:PasswordResetTest@3c947bc5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="invalidEmailTest()[pri:2, instance:PasswordResetTest@3c947bc5]" started-at="2025-07-20T16:34:01 IST" name="invalidEmailTest" finished-at="2025-07-20T16:34:01 IST" duration-ms="379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidEmailTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:PasswordResetTest@3c947bc5]" started-at="2025-07-20T16:34:01 IST" name="afterMethod" finished-at="2025-07-20T16:34:01 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidEmailTest status=SUCCESS method=PasswordResetTest.invalidEmailTest()[pri:2, instance:PasswordResetTest@3c947bc5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="emptyEmailTest()[pri:3, instance:PasswordResetTest@3c947bc5]" started-at="2025-07-20T16:34:01 IST" name="emptyEmailTest" finished-at="2025-07-20T16:34:02 IST" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyEmailTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:PasswordResetTest@3c947bc5]" started-at="2025-07-20T16:34:02 IST" name="afterMethod" finished-at="2025-07-20T16:34:02 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=emptyEmailTest status=SUCCESS method=PasswordResetTest.emptyEmailTest()[pri:3, instance:PasswordResetTest@3c947bc5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:PasswordResetTest@3c947bc5]" started-at="2025-07-20T16:34:02 IST" name="tearDown" finished-at="2025-07-20T16:34:02 IST" duration-ms="281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- PasswordResetTest -->
+      <class name="LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:LoginTest@5f16132a]" started-at="2025-07-20T16:33:53 IST" name="setup" finished-at="2025-07-20T16:33:55 IST" duration-ms="1289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testMandatoryFieldsEmpty()[pri:1, instance:LoginTest@5f16132a]" started-at="2025-07-20T16:33:55 IST" name="testMandatoryFieldsEmpty" finished-at="2025-07-20T16:33:56 IST" duration-ms="1143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMandatoryFieldsEmpty -->
+        <test-method is-config="true" signature="afterEachTest(org.testng.ITestResult)[pri:0, instance:LoginTest@5f16132a]" started-at="2025-07-20T16:33:56 IST" name="afterEachTest" finished-at="2025-07-20T16:33:56 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMandatoryFieldsEmpty status=SUCCESS method=LoginTest.testMandatoryFieldsEmpty()[pri:1, instance:LoginTest@5f16132a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterEachTest -->
+        <test-method signature="testInvalidCredentials()[pri:2, instance:LoginTest@5f16132a]" started-at="2025-07-20T16:33:56 IST" name="testInvalidCredentials" finished-at="2025-07-20T16:33:57 IST" duration-ms="812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCredentials -->
+        <test-method is-config="true" signature="afterEachTest(org.testng.ITestResult)[pri:0, instance:LoginTest@5f16132a]" started-at="2025-07-20T16:33:57 IST" name="afterEachTest" finished-at="2025-07-20T16:33:57 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidCredentials status=SUCCESS method=LoginTest.testInvalidCredentials()[pri:2, instance:LoginTest@5f16132a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterEachTest -->
+        <test-method signature="testValidCredentials()[pri:3, instance:LoginTest@5f16132a]" started-at="2025-07-20T16:33:57 IST" name="testValidCredentials" finished-at="2025-07-20T16:33:59 IST" duration-ms="2172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidCredentials -->
+        <test-method is-config="true" signature="afterEachTest(org.testng.ITestResult)[pri:0, instance:LoginTest@5f16132a]" started-at="2025-07-20T16:33:59 IST" name="afterEachTest" finished-at="2025-07-20T16:33:59 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidCredentials status=SUCCESS method=LoginTest.testValidCredentials()[pri:3, instance:LoginTest@5f16132a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterEachTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:LoginTest@5f16132a]" started-at="2025-07-20T16:33:59 IST" name="tearDown" finished-at="2025-07-20T16:33:59 IST" duration-ms="428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- LoginTest -->
+      <class name="RegisterPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RegisterPageTest@4efc180e]" started-at="2025-07-20T16:34:03 IST" name="setUp" finished-at="2025-07-20T16:34:04 IST" duration-ms="662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidValues()[pri:1, instance:RegisterPageTest@4efc180e]" started-at="2025-07-20T16:34:04 IST" name="testInvalidValues" finished-at="2025-07-20T16:34:06 IST" duration-ms="1634" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Expected error messages for invalid inputs expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Expected error messages for invalid inputs expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at RegisterPageTest.testInvalidValues(RegisterPageTest.java:154)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidValues -->
+        <test-method signature="testEmptyMandatoryFields()[pri:2, instance:RegisterPageTest@4efc180e]" started-at="2025-07-20T16:34:06 IST" name="testEmptyMandatoryFields" finished-at="2025-07-20T16:34:06 IST" duration-ms="716" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Expected error messages for empty mandatory fields expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Expected error messages for empty mandatory fields expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at RegisterPageTest.testEmptyMandatoryFields(RegisterPageTest.java:188)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyMandatoryFields -->
+        <test-method signature="testValidValues()[pri:3, instance:RegisterPageTest@4efc180e]" started-at="2025-07-20T16:34:06 IST" name="testValidValues" finished-at="2025-07-20T16:34:15 IST" duration-ms="8557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidValues -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RegisterPageTest@4efc180e]" started-at="2025-07-20T16:34:15 IST" name="tearDown" finished-at="2025-07-20T16:34:15 IST" duration-ms="253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RegisterPageTest -->
+      <class name="ProjectsPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:ProjectsPageTest@5fbdfdcf]" started-at="2025-07-20T16:34:02 IST" name="setUp" finished-at="2025-07-20T16:34:02 IST" duration-ms="629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="fetchFirstThreeProjectNames()[pri:0, instance:ProjectsPageTest@5fbdfdcf]" started-at="2025-07-20T16:34:03 IST" name="fetchFirstThreeProjectNames" description="Fetch first three project names and write them in extent report" finished-at="2025-07-20T16:34:03 IST" duration-ms="718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchFirstThreeProjectNames -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:ProjectsPageTest@5fbdfdcf]" started-at="2025-07-20T16:34:03 IST" name="tearDown" finished-at="2025-07-20T16:34:03 IST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- ProjectsPageTest -->
+    </test> <!-- AlertConfirmPromptSuiteTests -->
+  </suite> <!-- AlertConfirmPromptSuite -->
+</testng-results>

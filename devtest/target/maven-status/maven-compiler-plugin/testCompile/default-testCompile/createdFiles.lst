@@ -1,0 +1,7 @@
+PasswordResetTest$PasswordResetPage.class
+RegisterPageTest$RegisterPage.class
+LoginTest.class
+com\example\AppTest.class
+PasswordResetTest.class
+ProjectsPageTest.class
+RegisterPageTest.class

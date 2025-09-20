@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [AlertConfirmPromptSuite]" verbose="0">
+  <test thread-count="1" name="AlertConfirmPromptSuiteTests(failed)" verbose="0">
+    <classes>
+      <class name="RegisterPageTest">
+        <methods>
+          <include name="testInvalidValues"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testEmptyMandatoryFields"/>
+        </methods>
+      </class> <!-- RegisterPageTest -->
+    </classes>
+  </test> <!-- AlertConfirmPromptSuiteTests(failed) -->
+</suite> <!-- Failed suite [AlertConfirmPromptSuite] -->
